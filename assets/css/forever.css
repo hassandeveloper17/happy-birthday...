@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    text-align: center;
+    height: 100vh;
+    color: #fff;
+    background: #090a0f;
+}
+
+.bg-night {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at bottom, #1b2735, #090a0f);
+    z-index: -10;
+}
+
+/* Moon */
+.moon {
+    position: fixed;
+    top: 40px;
+    left: 50px;
+    width: 80px;
+    height: 80px;
+    background: radial-gradient(circle at 30% 30%, #fff, #dcdcdc);
+    border-radius: 50%;
+    box-shadow: 0 0 30px rgba(255,255,255,0.5);
+    z-index: -5;
+}
+
+/* Stars */
+.stars-container {
+    position: fixed;
+    inset: 0;
+    z-index: -5;
+}
+.star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.8;
+    animation: twinkle linear infinite;
+}
+@keyframes twinkle {
+    0%, 100% { opacity: 0.2; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.5); }
+}
+
+/* Shooting Stars */
+.shooting-star {
+    position: absolute;
+    width: 2px;
+    height: 80px;
+    background: linear-gradient(white, rgba(255,255,255,0));
+    transform: rotate(45deg);
+    animation: shoot linear forwards;
+}
+@keyframes shoot {
+    0% { transform: translate(0,0) rotate(45deg); opacity: 1; }
+    100% { transform: translate(500px,-500px) rotate(45deg); opacity: 0; }
+}
+
+.teddy-container {
+    width: 250px; /* teddy ka size */
+    margin: 50px auto 0 auto; /* page center me */
+    position: relative;
+    z-index: 5;
+}
+
+.teddy {
+    width: 100%;
+    display: block;
+    margin: 0 auto;
+}
+
+
+/* Romantic Text */
+.romantic-text {
+    margin-top: 40px;
+    font-size: 1.8rem;
+    line-height: 2.2rem;
+}
+.romantic-text .highlight {
+    font-family: 'Great Vibes', cursive;
+    color: #ff4d94;
+}
+
+/* Button */
+.next-btn-container {
+    margin-top: 50px;
+}
+.enter-btn {
+    padding: 12px 35px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #fff;
+    background: linear-gradient(135deg, #ff3c7d, #b44cff);
+    box-shadow: 0 15px 40px rgba(255,60,125,0.45);
+    transition: all 0.4s ease;
+}
+.enter-btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 25px 60px rgba(180,76,255,0.7);
+}

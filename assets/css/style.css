@@ -1,0 +1,369 @@
+/* ================================
+   Fonts Import
+================================= */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap');
+
+/* ================================
+   Global Reset
+================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+  background: linear-gradient(135deg, #fddde6, #ffe5f2, #ffd1e8);
+  position: relative;
+  color: #333;
+}
+
+/* ================================
+   General Animations
+================================= */
+@keyframes floatTeddy {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-15px) rotate(-3deg); }
+    100% { transform: translateY(0) rotate(3deg); }
+}
+
+@keyframes floatHeart {
+    0% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-20px) scale(1.1); }
+    100% { transform: translateY(0) scale(1); }
+}
+
+@keyframes floatHearts {
+    0% { transform: translateY(0) scale(1); opacity: 1; }
+    100% { transform: translateY(-800px) scale(0.5); opacity: 0; }
+}
+
+@keyframes sparkleAnim {
+    0% { transform: translateY(0) scale(1); opacity: 0.8; }
+    100% { transform: translateY(-1000px) scale(0.5); opacity: 0; }
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes heartbeat {
+    0% { transform: scale(1); }
+    25% { transform: scale(1.06); }
+    50% { transform: scale(1); }
+    75% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+
+/* ================================
+   INDEX PAGE / HERO
+================================= */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-shadow: 0 20px 50px rgba(0,0,0,0.6);
+}
+
+.hero-title span {
+  display: block;
+  font-size: clamp(2.8rem, 7vw, 5rem);
+  color: #ff9ecd;
+  animation: heartbeat 2.5s infinite;
+}
+
+.hero-tagline {
+  margin-top: 15px;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  opacity: 0.9;
+}
+
+.teddy-container {
+    text-align: center;
+    margin-top: 20px; /* Title ke neeche gap */
+}
+
+.teddy {
+    width: 180px;   /* Teddy ka size adjust kar sakte ho */
+    height: auto;
+}
+.teddy-container {
+    position: relative; /* ya absolute agar hero ke center me fix karna hai */
+    margin: 20px auto;
+    animation: floatTeddy 3s ease-in-out infinite alternate;
+}
+
+@keyframes floatTeddy {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-15px); }
+}
+
+.enter-btn1 {
+  padding: 15px 40px;
+  border-radius: 60px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #fff;
+  background: linear-gradient(135deg, #ff3c7d, #b44cff);
+  box-shadow: 0 20px 60px rgba(255,60,125,0.45);
+  transition: all 0.4s ease;
+}
+
+.enter-btn1:hover {
+  transform: translateY(-5px) scale(1.08);
+  box-shadow: 0 30px 80px rgba(180,76,255,0.7);
+}
+
+/* ================================
+   ABOUT PAGE
+================================= */
+.about-text {
+  margin: 35px auto 25px;
+  max-width: 780px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  border-radius: 22px;
+  padding: 30px 28px;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.45),
+              inset 0 0 40px rgba(255,180,220,0.15);
+  animation: fadeUp 1.2s ease forwards;
+}
+
+.about-text p {
+  font-size: clamp(1.05rem, 2.4vw, 1.25rem);
+  line-height: 1.9;
+  margin-bottom: 18px;
+  color: #333;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.about-text p:last-child { margin-bottom: 0; }
+
+.qualities {
+  margin: 45px auto 35px;
+  display: flex;
+  gap: 22px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.quality-card {
+  width: 180px;
+  padding: 22px 18px;
+  border-radius: 18px;
+  background: linear-gradient(145deg, rgba(255,120,190,0.25), rgba(140,80,255,0.25));
+  backdrop-filter: blur(12px);
+  text-align: center;
+  box-shadow: 0 18px 45px rgba(0,0,0,0.45);
+  transition: all 0.4s ease;
+}
+
+.quality-card span {
+  font-size: 2.2rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.quality-card p {
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+
+.quality-card:hover {
+  transform: translateY(-10px) scale(1.06);
+  box-shadow: 0 30px 70px rgba(255,120,200,0.55);
+}
+
+/* Love line heartbeat */
+.love-line {
+  margin: 20px 0 40px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ff4d94;
+  animation: heartbeat 2.5s infinite;
+  text-shadow: 0 0 20px rgba(255,120,180,0.6);
+}
+
+/* ================================
+   LETTER PAGE
+================================= */
+.letter-container {
+    max-width: 900px;
+    margin: 50px auto;
+    background: rgba(255,255,255,0.9);
+    padding: 40px 60px;
+    border-radius: 25px;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.2);
+    position: relative;
+    z-index: 1;
+}
+
+h1.letter-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3rem;
+    color: #ff4d94;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.letter-text {
+    font-size: 1.2rem;
+    line-height: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.highlight {
+    color: #ff1a75;
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+.closing {
+    text-align: right;
+    margin-top: 40px;
+    font-size: 1.1rem;
+    color: #ff4d94;
+}
+
+/* Teddy styling */
+.teddy-corner {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    z-index: 2;
+}
+
+.teddy-corner .teddy {
+    width: 120px;
+    animation: floatTeddy 3s ease-in-out infinite alternate;
+}
+
+/* Floating hearts */
+.heart {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background: url('images/heart.png') no-repeat center center;
+    background-size: contain;
+    pointer-events: none;
+    z-index: 10;
+    bottom: -50px;
+    animation: floatHearts linear infinite;
+}
+
+.heart:nth-child(1) { left: 10%; animation-duration: 8s; animation-delay: 0s; }
+.heart:nth-child(2) { left: 25%; animation-duration: 10s; animation-delay: 2s; }
+.heart:nth-child(3) { left: 40%; animation-duration: 9s; animation-delay: 1s; }
+.heart:nth-child(4) { left: 55%; animation-duration: 11s; animation-delay: 3s; }
+.heart:nth-child(5) { left: 70%; animation-duration: 8s; animation-delay: 0.5s; }
+.heart:nth-child(6) { left: 85%; animation-duration: 12s; animation-delay: 2.5s; }
+
+/* Fade-in animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+.fade-in.appear {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ================================
+   COUPLE PAGE
+================================= */
+.couple-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Couple Page Teddy */
+.couple-teddy-container {
+    width: 300px; /* teddy size adjust karo */
+    margin: 50px auto 0 auto; /* page center me */
+    position: relative;
+    z-index: 5;
+}
+
+.couple-teddy {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.quote {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    color: #ff4d94;
+}
+
+.quote .highlight {
+    color: #ff1a75;
+    font-weight: 700;
+}
+
+/* Sparkles */
+.sparkle-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.sparkle {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: radial-gradient(circle, #fff 0%, rgba(255,255,255,0) 70%);
+    border-radius: 50%;
+    opacity: 0.8;
+    animation: sparkleAnim linear infinite;
+}
+
+/* ================================
+   Responsive
+================================= */
+@media (max-width: 768px) {
+    h1.letter-title { font-size: 2.5rem; }
+    .letter-text { font-size: 1.1rem; line-height: 1.8rem; }
+    .teddy-corner .teddy { width: 90px; }
+    .teddy-boy, .teddy-girl { width: 120px; }
+    .heart-held { width: 50px; top: 30px; }
+    .quote { font-size: 2rem; }
+}
+
+@media (max-width: 480px) {
+    h1.letter-title { font-size: 2rem; }
+    .letter-text { font-size: 1rem; line-height: 1.7rem; }
+    .teddy-corner .teddy { width: 70px; }
+    .teddy-boy, .teddy-girl { width: 90px; }
+    .heart-held { width: 40px; top: 25px; }
+    .quote { font-size: 1.5rem; }
+}

@@ -1,0 +1,238 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap');
+
+/* Body & Background */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fddde6, #ffe5f2, #ffd1e8);
+    overflow-x: hidden;
+    text-align: center;
+    min-height: 100vh;
+    position: relative;
+}
+
+/* Gradient background */
+.bg-gradient {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #fddde6, #ffe5f2, #ffd1e8);
+    z-index: -10;
+}
+
+/* Birthday Text */
+.birthday-text h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.8rem;
+    color: #ff1a75;
+    margin-top: 40px;
+}
+.birthday-text h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.8rem;
+    color: #ff4d94;
+    margin-top: 10px;
+}
+
+/* Cake */
+.cake-container {
+    margin: 50px auto;
+    position: relative;
+    width: 220px;
+    height: 200px;
+}
+
+/* Cake Layers */
+.cake-layer {
+    width: 200px;
+    margin: 0 auto;
+    border-radius: 15px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+}
+
+.cake-layer1 {
+    height: 50px;
+    bottom: 0;
+    background: #ffb3c6;
+}
+.cake-layer2 {
+    height: 40px;
+    bottom: 50px;
+    background: #ff99b3;
+}
+.cake-layer3 {
+    height: 30px;
+    bottom: 90px;
+    background: #ff80a0;
+}
+
+/* Candles */
+.candles {
+    display: flex;
+    justify-content: space-around;
+    position: absolute;
+    top: 0px;
+    width: 100%;
+}
+.candle {
+    width: 10px;
+    height: 40px;
+    background: #ffd700;
+    border-radius: 5px;
+    position: relative;
+    cursor: pointer;
+}
+.flame {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 6px;
+    height: 12px;
+    background: #ff4500;
+    border-radius: 50%;
+    animation: flame 1s infinite alternate;
+}
+.candle.blown .flame {
+    display: none;
+}
+
+/* Flame Animation */
+@keyframes flame {
+    0% { transform: translateX(-50%) translateY(0) scaleY(1); opacity: 1; }
+    100% { transform: translateX(-50%) translateY(-5px) scaleY(0.8); opacity: 0.7; }
+}
+
+/* Sparkles */
+.sparkle-container {
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 220px;
+    height: 80px;
+    overflow: visible;
+}
+.sparkle {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: radial-gradient(circle, #fff 0%, rgba(255,255,255,0) 70%);
+    border-radius: 50%;
+    animation: sparkleAnim linear infinite;
+}
+.sparkle:nth-child(1){ left: 20px; animation-duration: 1.2s; }
+.sparkle:nth-child(2){ left: 80px; animation-duration: 1s; }
+.sparkle:nth-child(3){ left: 140px; animation-duration: 1.4s; }
+.sparkle:nth-child(4){ left: 100px; animation-duration: 1.3s; }
+
+@keyframes sparkleAnim {
+    0% { transform: translateY(0) scale(1); opacity: 0.8; }
+    100% { transform: translateY(-60px) scale(0.5); opacity: 0; }
+}
+/* Floating Balloons - Full CSS with mixed colors */
+.balloon {
+    position: absolute;
+    bottom: -150px; /* Start below screen */
+    width: 60px;
+    height: 80px;
+    border-radius: 50% 50% 50% 50%;
+    animation: floatUp linear infinite;
+    z-index: 0;
+}
+
+/* Balloon 1 - Pink/Red Gradient */
+.balloon1 {
+    left: 5%;
+    animation-duration: 2s;
+    background: radial-gradient(circle at 30% 30%, #ff6f91, #ff9ecd);
+}
+
+/* Balloon 2 - Yellow Gradient */
+.balloon2 {
+    left: 20%;
+    animation-duration: 3s;
+    animation-delay: 1s;
+    background: radial-gradient(circle at 30% 30%, #ffd700, #fffacd);
+}
+
+/* Balloon 3 - Red Gradient */
+.balloon3 {
+    left: 35%;
+    animation-duration: 4s;
+    animation-delay: 2s;
+    background: radial-gradient(circle at 30% 30%, #ff4d4d, #ff9999);
+}
+
+/* Balloon 4 - Pink/Yellow Mix */
+.balloon4 {
+    left: 50%;
+    animation-duration: 5s;
+    animation-delay: 3s;
+    background: radial-gradient(circle at 30% 30%, #ffccff, #ffeb3b);
+}
+
+/* Balloon 5 - Orange/Red Mix */
+.balloon5 {
+    left: 65%;
+    animation-duration: 6s;
+    animation-delay: 1.5s;
+    background: radial-gradient(circle at 30% 30%, #ff9966, #ff4d4d);
+}
+
+/* Balloon 6 - Yellow/Light Orange Mix */
+.balloon6 {
+    left: 75%;
+    animation-duration: 7s;
+    animation-delay: 2.5s;
+    background: radial-gradient(circle at 30% 30%, #fff176, #ffc107);
+}
+
+/* Balloon 7 - Pink/Orange Mix */
+.balloon7 {
+    left: 85%;
+    animation-duration: 8s;
+    animation-delay: 3.5s;
+    background: radial-gradient(circle at 30% 30%, #ff80ab, #ffb74d);
+}
+
+/* Balloon Float Animation */
+@keyframes floatUp {
+    0% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-200px) rotate(10deg); }
+    100% { transform: translateY(-400px) rotate(-10deg); }
+}
+
+
+/* Next Button */
+.next-btn-container {
+    margin-top: 40px;
+    text-align: center;
+}
+.enter-btn {
+    padding: 15px 40px;
+    border-radius: 60px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #fff;
+    background: linear-gradient(135deg, #ff3c7d, #b44cff);
+    box-shadow: 0 20px 60px rgba(255,60,125,0.45);
+    transition: all 0.4s ease;
+}
+.enter-btn:hover {
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 30px 80px rgba(180,76,255,0.7);
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .cake-container { width: 150px; height: 150px; }
+    .sparkle-container { width: 150px; left: 50%; }
+    .birthday-text h1{ font-size:2rem;}
+    .birthday-text h2{ font-size:1.3rem;}
+}

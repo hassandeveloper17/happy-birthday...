@@ -1,0 +1,46 @@
+.hearts-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hearts-container::before {
+  content: "💖 💕 💘 💗 💓";
+  position: absolute;
+  inset: 0;
+  font-size: 2.2rem;
+  opacity: 0.25;
+  animation: floatHearts 20s linear infinite;
+}
+
+@keyframes floatHearts {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(-120%);
+  }
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 15px #ff9ecd, 0 0 40px #ff3c7d;
+  }
+  to {
+    text-shadow: 0 0 25px #ffd6ea, 0 0 80px #b44cff;
+  }
+}
+/* REAL FLOATING HEARTS */
+.floating-heart {
+  animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0) scale(1);
+  }
+  to {
+    transform: translateY(-110vh) scale(1.4);
+  }
+}
